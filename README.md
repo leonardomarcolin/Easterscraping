@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/379b461d-6565-421b-b14a-d4615b9a7e37
 
 ## Sobre o projeto
 
-Se você é fã dos chocolates da Stuttgart, este script é para você. Basta executar o arquivo para enviar a si mesmo (ou a qualquer pessoa cujo e-mail você tenha) um relatório com todos os chocolates disponíveis e seus respectivos preços na seção de bomboniere do site da Stuttgart.
+Se você é fã dos lebkuchen (ou pão de mel) da Stuttgart, este script é para você. Basta executar o arquivo para enviar a si mesmo (ou a qualquer pessoa cujo e-mail você tenha) um relatório com todos os produtos disponíveis e seus respectivos preços na seção de lebkuchen do site da Stuttgart.
 
 O projeto foi feito em **Python** como linguagem principal e **MySQL** como banco de dados para armazenar as informações.
 
@@ -42,13 +42,3 @@ Para que o script funcione corretamente, você precisará ter instalado:
 > **Observação:** o projeto vem originalmente com um e-mail de exemplo (tanto para envio quanto para recebimento) e uma senha de app de exemplo. Troque por seus dados antes de executar.
 
 > **Atenção:** a cada execução, o script apaga e recria o banco de dados `CHOCOLATERIA`. Não utilize esse nome se você já tiver um banco com ele no seu MySQL.
-
-## Gerando um executável (opcional)
-
-Se quiser transformar o script em um arquivo executável, rode no terminal:
-
-```bash
-pyinstaller --onefile --noconsole main.py
-```
-
-Serão criadas novas pastas no diretório do script. Abra a pasta `dist` e, dentro dela, você encontrará o script como um arquivo `.exe`, que enviará o e-mail toda vez que for aberto.
