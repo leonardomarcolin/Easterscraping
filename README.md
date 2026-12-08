@@ -1,5 +1,11 @@
 # Easterscraping
 
+
+
+https://github.com/user-attachments/assets/379b461d-6565-421b-b14a-d4615b9a7e37
+
+
+
 ## Sobre o projeto
 
 Se você é fã dos chocolates da Stuttgart, este script é para você. Basta executar o arquivo para enviar a si mesmo (ou a qualquer pessoa cujo e-mail você tenha) um relatório com todos os chocolates disponíveis e seus respectivos preços na seção de bomboniere do site da Stuttgart.
